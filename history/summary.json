@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.18%",
     "time": 2176,
-    "timeDay": 291,
-    "timeWeek": 190,
-    "timeMonth": 232,
-    "timeYear": 1967,
+    "timeDay": 263,
+    "timeWeek": 204,
+    "timeMonth": 228,
+    "timeYear": 1977,
     "dailyMinutesDown": {
       "2025-12-16": 71,
       "2025-12-17": 69,
@@ -76,19 +76,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/docs.changeset.io.ico",
     "slug": "changeset-documentation",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "81.80%",
-    "uptimeWeek": "97.40%",
-    "uptimeMonth": "99.40%",
-    "uptimeYear": "99.94%",
+    "uptime": "99.90%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "80.97%",
+    "uptimeMonth": "95.62%",
+    "uptimeYear": "99.63%",
     "time": 331,
     "timeDay": 0,
-    "timeWeek": 246,
-    "timeMonth": 269,
-    "timeYear": 321,
+    "timeWeek": 248,
+    "timeMonth": 272,
+    "timeYear": 320,
     "dailyMinutesDown": {
       "2025-12-05": 32,
-      "2026-12-02": 262
+      "2026-12-04": 20,
+      "2026-12-03": 1440,
+      "2026-12-02": 458
     }
   }
 ]
